@@ -13,6 +13,8 @@ services:
       GITEA__service__REQUIRE_SIGNIN_VIEW: false
       GITEA__service__ENABLE_NOTIFY_MAIL: true
       GITEA__webhook__ALLOWED_HOST_LIST: "${ALLOWED_HOST_LIST}"
+      GITEA__security__EGRESS_MODE: "lax"
+      GITEA__security__ALLOWED_HOST_LIST: "${ALLOWED_HOST_LIST}"
       GITEA__mailer__ENABLED: "true"
       GITEA__mailer__PROTOCOL: "${MAIL_PROTO:-smtps}"
       GITEA__mailer__SMTP_ADDR: "${MAIL_HOST}"
