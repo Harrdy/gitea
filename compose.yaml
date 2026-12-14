@@ -21,6 +21,11 @@ services:
       GITEA__mailer__SMTP_PORT: "${MAIL_PORT:-465}"
       GITEA__mailer__USER: "${MAIL_USER}"
       GITEA__mailer__FROM: "${MAIL_FROM}"
+      GITEA__actions__ARTIFACT_RETENTION_DAYS: "3"
+      GITEA__actions__LOG_RETENTION_DAYS: "14"
+      GITEA__actions__RUN_RETENTION_DAYS: "30"
+      GITEA__cron.cleanup_actions__RUN_AT_START: "true"
+      GITEA__cron.cleanup_action_runs__RUN_AT_START: "true"
       USER_UID: "${PUID}"
       USER_GID: "${PGID}"
       USER: git
